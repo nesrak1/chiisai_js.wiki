@@ -30,7 +30,7 @@ Anyway, make sure the setting is "Assume global variable `varname` is `WebGL can
 
 **Move the WebGL renaming code after the context is created.**
 
-RegPack assumes the canvas variable is global but this depends on the fact that gl has to be set when the variable is defined. Since the context is created in setup, you'll have to look for a line of code at the beginning like this: `for(e in b)b[e[0]+[e[7]]+[e[13]]]=b[e];` and move it past the code above that calls `getContext`.
+RegPack assumes the canvas variable is global but this depends on the fact that gl has to be set when the variable is defined. Since the context is created in setup, you'll have to look for a line of code at the beginning like this: `for(e in b)b[e[0]+[e[7]]+[e[13]]]=b[e];` and move it past the code in the above paragraph that calls `getContext`.
 
 **Add into a zip and compress with advzip -4 flag set.**
 
