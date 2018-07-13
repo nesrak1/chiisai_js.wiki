@@ -22,9 +22,9 @@ Sometimes it is easier to keep all of your code in the same file (of course not 
 
 If on the command line, use `java -jar ccnew.jar --compilation_level ADVANCED_OPTIMIZATIONS --language_in="ECMASCRIPT6" --language_out="ECMASCRIPT6" --js engine_small.js --js_output_file ee.js`. You can remove `"use strict";` from the top.
 
-**Run [RegPack](https://siorki.github.io/regPack.html) with WebGL on the context var then take the processed version.**
+**Run [RegPack](https://siorki.github.io/regPack.html) with WebGL on the context var then take the preprocessed version.**
 
-This is probably very inefficent considering it also tries to RegPack which takes a long time even though we won't use it. Someone could probably make a modification to it or another program entirely.
+This is probably very inefficient considering it also tries to RegPack which takes a long time even though we won't use it. Someone could probably make a modification to it or another program entirely.
 
 Anyway, make sure the setting is "Assume global variable `varname` is `WebGL canvas context`", where varname is the name of the variable that closure set where it says `varname=document.getElementById("c").getContext("webgl2");` RegPack will then shorten the names of gl calls and constants (except that it fails to correctly OR two constants together so check for the gl.clear call to make sure it doesn't have `gl.DEPTH_BUFFER_BIT`. The correct code is `b.clear(16640);`)
 
@@ -53,4 +53,4 @@ O
 ```
 (where w = e but e is taken as exp(1) in algebrite)
 
-This is a much better solution than using for loops (which are inefficent) or tons upon tons of matrix multiplying (which actually doesn't compress very well despite having duplicate information you think would compress good).
+This is a much better solution than using for loops (which are inefficient) or tons upon tons of matrix multiplying (which actually doesn't compress very well despite having duplicate information you think would compress good).
